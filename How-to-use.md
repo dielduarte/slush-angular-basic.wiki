@@ -6,4 +6,4 @@ In folder required try this:
 
 This command initializes the generator, look this:
 
-GIF...
+![](http://g.recordit.co/0mogc7vdZT.gif)
